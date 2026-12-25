@@ -26,3 +26,4 @@ No build step — open `index.html` or visit the live link.
 - GitHub: [@Priyanshu-31190](https://github.com/Priyanshu-31190)
 - LinkedIn: [priyanshu31190](https://www.linkedin.com/in/priyanshu31190)
 - Instagram: [@_lens_andlight_](https://instagram.com/_lens_andlight_)
+- Personal Instagram: [@priyanshu_31190](https://instagram.com/priyanshu_31190)
